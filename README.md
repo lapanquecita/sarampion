@@ -1,5 +1,7 @@
 # Sarampión en México
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=mexico-measles)
+
 El sarampión es una enfermedad viral altamente contagiosa causada por un virus del género *Morbillivirus*. Se transmite principalmente a través de gotitas en el aire al toser o estornudar.
 
 Sus síntomas comienzan con fiebre alta, tos seca, secreción nasal y ojos enrojecidos, seguidos de una erupción rojiza que se extiende por todo el cuerpo. Aunque suele afectar principalmente a niños, puede presentarse a cualquier edad y provocar complicaciones en algunos casos.
